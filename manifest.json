@@ -1,0 +1,69 @@
+{
+  "id": "spotify",
+  "name": "Spotify",
+  "version": "1.0.0",
+  "description": "Control Spotify playback — play/pause, skip tracks, adjust volume, and show now-playing info.",
+  "author": "MacroPad Team",
+  "icon": "🎵",
+  "minAppVersion": "1.0.0",
+  "widgets": [
+    {
+      "key": "spotify.nowPlaying",
+      "label": "Now Playing",
+      "icon": "🎵",
+      "field": "value",
+      "defaultColSpan": 3,
+      "defaultRowSpan": 1,
+      "description": "Current track name"
+    },
+    {
+      "key": "spotify.nowPlaying",
+      "label": "Artist",
+      "icon": "🎤",
+      "field": "artist",
+      "defaultColSpan": 2,
+      "defaultRowSpan": 1,
+      "description": "Current artist name"
+    }
+  ],
+  "actions": [
+    {
+      "key": "spotify.playPause",
+      "label": "Play / Pause",
+      "componentType": "button",
+      "description": "Toggle Spotify play/pause"
+    },
+    {
+      "key": "spotify.next",
+      "label": "Next Track",
+      "componentType": "button",
+      "description": "Skip to next track"
+    },
+    {
+      "key": "spotify.previous",
+      "label": "Previous Track",
+      "componentType": "button",
+      "description": "Go to previous track"
+    },
+    {
+      "key": "spotify.volumeUp",
+      "label": "Volume Up",
+      "componentType": "slider",
+      "description": "Increase Spotify volume"
+    },
+    {
+      "key": "spotify.volumeDown",
+      "label": "Volume Down",
+      "componentType": "slider",
+      "description": "Decrease Spotify volume"
+    },
+    {
+      "key": "spotify.nowPlaying",
+      "label": "Now Playing",
+      "componentType": "tile",
+      "description": "Displays current track and artist"
+    }
+  ],
+  "homepage": "https://github.com/chunkies/macropad-plugin-spotify",
+  "authorUrl": "https://github.com/chunkies"
+}
